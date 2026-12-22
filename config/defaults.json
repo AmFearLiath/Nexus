@@ -1,0 +1,16 @@
+{
+  "host": "127.0.0.1",
+  "user": "Admin",
+  "port": 4780,
+  "openBrowser": true,
+  "data": ".nexus",
+  "workspace": "projects",
+  "ollama": "http://127.0.0.1:11434",
+  "allowSubscriptionCLI": false,
+  "maxLocalModelGB": 17,
+  "ollamaGPU": 0,
+  "allowedOllama": ["Gemma4-26B-MoE:latest", "Sara:latest"],
+  "readOnlyRoots": [],
+  "protectedBranches": ["main", "master", "production", "release"],
+  "projects": []
+}

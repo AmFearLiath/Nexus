@@ -1,0 +1,15 @@
+{
+  "name": "nexus-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "start": "node --experimental-sqlite src/main.js",
+    "stop": "node src/control.js stop",
+    "test": "node --experimental-sqlite --test tests/*.test.js",
+    "accept": "node --experimental-sqlite tests/live.js",
+    "inventory": "node --experimental-sqlite tools/inventory.js",
+    "verify": "node --experimental-sqlite tools/verify.js"
+  }
+}

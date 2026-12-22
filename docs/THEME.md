@@ -1,0 +1,7 @@
+# Gestaltung und SysCore
+
+Die Ausgangsanalyse umfasste den Design-Editor, das Farb- und Schriftmodell, die Effektsteuerung sowie die Regeln der zugehörigen Stilvorlagen. Die eigene JavaScript-Laufzeit aus `static/js/theme_engine.js` und die zugehörigen Effektabschnitte aus `static/css/theme_engine.css` wurden als lokale Dateien `public/effects.js` und `public/effects.css` angepasst. Die Bedienoberfläche ist in `public/theme.js` auf das NEXUS-Datenmodell zugeschnitten.
+
+**Theme-Editor** bietet fünf Ausgangsdesigns, Hell- und Dunkelumschaltung, eigene Farbwerte, lokale Schriften pro Bereich, Größen, Zeilenhöhe, Laufweite, Ecken, Dichte, Deckkraft, Logo-Größe und zwanzig schaltbare Effekte. Änderungen erscheinen direkt auf der Seite. Das Verlassen des Editors verwirft die ungespeicherte Vorschau. Speichern behält das Design unter seinem Namen. Die Auswahl für diesen Browser liegt lokal. Das Zurücksetzen stellt das Grunddesign wieder her.
+
+JSON-Export und -Import verwenden die bekannten Tokens. Unbekannte Felder werden ignoriert. Zahlen werden begrenzt. Es gibt keinen freien CSS- oder Scriptimport. Externe Schriftabrufe, Logo-Uploads, serverseitige SysCore-Konten, produktive Konfiguration, Datenbank, globale Mandantenregeln und die separate Hintergrundgalerie wurden nicht übernommen. Die Browserpräferenz für reduzierte Bewegung wird berücksichtigt. Ungewöhnliche Farbkombinationen können Kontraste verringern. Zum Wiederherstellen ein Ausgangsdesign wählen.

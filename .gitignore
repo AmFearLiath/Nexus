@@ -1,0 +1,14 @@
+.nexus/
+.run/
+projects/
+node_modules/
+*.sqlite*
+*.log
+__pycache__/
+.env
+start.md
+config/*.json
+!config/defaults.json
+docs/VAELITH-MIGRATION.md
+docs/local/
+*.zip
